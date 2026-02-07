@@ -1,0 +1,22 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove caffeine.ai watermark from Serendipity AI landing page footer",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Remove the caffeine.ai watermark text and link from the landing page footer.",
+      "acceptanceCriteria": [
+        "Landing page footer no longer contains the text “Built with ❤️ using” or the link text “caffeine.ai”.",
+        "No link to https://caffeine.ai appears anywhere on the landing page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/LandingPage.tsx",
+          "operation": "modify",
+          "description": "Update the footer markup to remove the “Built with ❤️ using” text and remove the anchor linking to https://caffeine.ai, ensuring no remaining references to caffeine.ai exist on the landing page."
+        }
+      ]
+    }
+  ]
+}

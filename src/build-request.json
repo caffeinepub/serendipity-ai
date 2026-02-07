@@ -1,0 +1,47 @@
+{
+  "kind": "build_request",
+  "title": "Remove caffeine.ai watermark from landing page footer",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Remove the “Built with ❤️ using caffeine.ai” watermark from the bottom (footer) of the Serendipity AI landing page, including removing the link to https://caffeine.ai.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "And the caffeine.ai watermark from below."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page footer no longer contains the text “Built with ❤️ using” or the link text “caffeine.ai”.",
+        "No link to https://caffeine.ai appears anywhere on the landing page."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/components/ui (compose components instead).",
+    "Do not edit frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx (immutable paths).",
+    "Keep the existing automatic light/dark behavior based on prefers-color-scheme; do not add a manual toggle unless explicitly requested."
+  ],
+  "nonGoals": [
+    "Adding a user-facing light/dark mode toggle UI.",
+    "Changing the existing adaptive gradient/background design beyond what is necessary to remove the watermark."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

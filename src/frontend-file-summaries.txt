@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps LandingPage with ThemeProvider for automatic light/dark mode detection based on system preferences.",
+  "frontend/src/pages/LandingPage.tsx": "Complete landing page with hero section, feature cards, header navigation, and footer displaying Serendipity AI branding without external watermarks.",
+  "frontend/src/index.css": "Global styles with Zalando Sans fonts, adaptive gradient backgrounds using prefers-color-scheme media queries, and OKLCH color system with sage green and warm neutral palette.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Zalando Sans font families (heading and body), custom color tokens, and design system utilities.",
+  "frontend/index.html": "HTML entry point with updated meta tags and title for Serendipity AI landing page.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for future React Query hooks when backend integration is needed for Account, API, and Chat features."
+}
